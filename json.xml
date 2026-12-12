@@ -1,22 +1,33 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-			<info>
-		<version>1.203</version>
-	<versionmin>1.01</versionmin>
-	<url>https://qxjjh.github.io/myapp-update/薪资_1.203.apk</url>
-	<description>【优化】增加自定义其他加项
-	【优化】社保缴费基数新增园区
-	【优化】个人所得税计算方法
-	【优化】其他已知BUG</description>
-<condition>
-    <all>1</all>
-    <pushtime>2025-9-23</pushtime>
-    <lastupdatetime>2025-9-25</lastupdatetime>
-    <conditions>
-      <userid>10,1</userid>
-      <brand></brand>
-      <system></system>
-      <md5Value>6dfb7a1129f7e21a7bfa8de28de85357</md5Value>
-    </conditions>
-  </condition>
+<info>
+    <version>1.204</version>
+    <versionmin>2</versionmin>
+
+    <url>https://qxjjh.github.io/myapp-update/薪资_1.204.apk</url>
+
+    <description>【新增】四二制排班日历，支持A班、B班、C班左右滑动切换
+【新增】支持上下滑动切换月份，周日调整为每周第一列
+【新增】按每月21日至次月20日统计结算周期
+【新增】自动计算并填写1.5倍加班基数、两倍轮班加班和法定三倍加班
+【新增】支持农历、二十四节气、法定节假日及调休补班显示
+【新增】法定三倍工资日标识，国庆节10月1日至3日支持离线识别
+【优化】节假日支持在线同步，网络失败时自动使用本地数据
+【优化】日历增加日期边框、间隔底色及紧凑布局
+【优化】两倍加班默认按每个轮班休息第一天10小时计算
+【修复】每月1日至20日应归属于上月21日至本月20日结算周期的问题
+【修复】部分年份法定节假日和三倍工资日未显示的问题</description>
+
+    <condition>
+        <all>1</all>
+        <pushtime>2026-12-13</pushtime>
+        <lastupdatetime>2026-12-13</lastupdatetime>
+
+        <conditions>
+            <userid>10,1</userid>
+            <brand></brand>
+            <system></system>
+            <md5Value>e89b158e4bcf988ebd09eb83f5378e87</md5Value>
+        </conditions>
+    </condition>
 </info>
