@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <info>
-    <version>1.204</version>
-    <versionmin>1.204</versionmin>
+    <version>1.205</version>
+    <versionmin>1.205</versionmin>
 
     <url>https://qxjjh.github.io/myapp-update/薪资_1.204.apk</url>
 
@@ -27,7 +27,7 @@
             <userid>10,1</userid>
             <brand></brand>
             <system></system>
-            <md5Value>012312ae87feabc9b0d08cf2e8d6c8e1</md5Value>
+            <md5Value>6ca8143ac127ea92a1b6b96ae75e9472</md5Value>
         </conditions>
     </condition>
 </info>
